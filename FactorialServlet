@@ -36,3 +36,4 @@ public class FactorialServlet extends HttpServlet {
         out.println("</html>"); 
     } 
 } 
+( FactorialServlet?num=5 )URL
